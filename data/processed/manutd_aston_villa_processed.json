@@ -1,0 +1,288 @@
+{
+    "match_id": 1903450,
+    "teams": {
+        "home": "Manchester United",
+        "away": "Aston Villa"
+    },
+    "tournament": "Premier League",
+    "date": "/Date(1773532800000)/",
+    "home_players_preview": [
+        {
+            "name": "Bruno Fernandes",
+            "rating": 7.443461538461538
+        },
+        {
+            "name": "Matheus Cunha",
+            "rating": 7.062692307692308
+        },
+        {
+            "name": "Amad Diallo",
+            "rating": 7.024347826086958
+        },
+        {
+            "name": "Casemiro",
+            "rating": 7.0233333333333325
+        },
+        {
+            "name": "Patrick Dorgu",
+            "rating": 6.925
+        },
+        {
+            "name": "Matthijs de Ligt",
+            "rating": 6.922307692307691
+        },
+        {
+            "name": "Bryan Mbeumo",
+            "rating": 6.916666666666665
+        },
+        {
+            "name": "Diogo Dalot",
+            "rating": 6.81962962962963
+        },
+        {
+            "name": "Benjamin Sesko",
+            "rating": 6.730833333333333
+        },
+        {
+            "name": "Lisandro MartÃ­nez",
+            "rating": 6.671428571428572
+        },
+        {
+            "name": "Harry Maguire",
+            "rating": 6.659375
+        },
+        {
+            "name": "Luke Shaw",
+            "rating": 6.588620689655172
+        },
+        {
+            "name": "Senne Lammens",
+            "rating": 6.544782608695653
+        },
+        {
+            "name": "Noussair Mazraoui",
+            "rating": 6.506666666666666
+        },
+        {
+            "name": "Mason Mount",
+            "rating": 6.498235294117647
+        },
+        {
+            "name": "Ayden Heaven",
+            "rating": 6.473846153846154
+        },
+        {
+            "name": "Kobbie Mainoo",
+            "rating": 6.455499999999999
+        },
+        {
+            "name": "Manuel Ugarte",
+            "rating": 6.3989473684210525
+        },
+        {
+            "name": "Shea Lacey",
+            "rating": 6.369999999999999
+        },
+        {
+            "name": "Leny Yoro",
+            "rating": 6.3646153846153855
+        },
+        {
+            "name": "Joshua Zirkzee",
+            "rating": 6.361111111111112
+        },
+        {
+            "name": "Jack Fletcher",
+            "rating": 6.23
+        },
+        {
+            "name": "Altay Bayindir",
+            "rating": 6.133333333333333
+        },
+        {
+            "name": "Tyler Fredricson",
+            "rating": 6.12
+        },
+        {
+            "name": "Bendito Mantato",
+            "rating": 6.07
+        },
+        {
+            "name": "Tyrell Malacia",
+            "rating": 6.035
+        },
+        {
+            "name": "Tyler Fletcher",
+            "rating": 6
+        }
+    ],
+    "away_players_preview": [
+        {
+            "name": "Boubacar Kamara",
+            "rating": 6.9561111111111105
+        },
+        {
+            "name": "Douglas Luiz",
+            "rating": 6.886666666666667
+        },
+        {
+            "name": "Youri Tielemans",
+            "rating": 6.882941176470588
+        },
+        {
+            "name": "Morgan Rogers",
+            "rating": 6.841724137931036
+        },
+        {
+            "name": "Matty Cash",
+            "rating": 6.8314814814814815
+        },
+        {
+            "name": "Emiliano MartÃ­nez",
+            "rating": 6.791199999999999
+        },
+        {
+            "name": "Amadou Onana",
+            "rating": 6.7620000000000005
+        },
+        {
+            "name": "Ollie Watkins",
+            "rating": 6.692857142857142
+        },
+        {
+            "name": "John McGinn",
+            "rating": 6.656818181818181
+        },
+        {
+            "name": "Ezri Konsa",
+            "rating": 6.636428571428572
+        },
+        {
+            "name": "Tyrone Mings",
+            "rating": 6.604166666666667
+        },
+        {
+            "name": "Pau Torres",
+            "rating": 6.545625
+        },
+        {
+            "name": "Lucas Digne",
+            "rating": 6.535833333333334
+        },
+        {
+            "name": "Ian Maatsen",
+            "rating": 6.5330434782608675
+        },
+        {
+            "name": "Emiliano BuendÃ­a",
+            "rating": 6.532222222222223
+        },
+        {
+            "name": "Evann Guessand",
+            "rating": 6.395384615384615
+        },
+        {
+            "name": "Ross Barkley",
+            "rating": 6.390833333333333
+        },
+        {
+            "name": "Tammy Abraham",
+            "rating": 6.385000000000001
+        },
+        {
+            "name": "Donyell Malen",
+            "rating": 6.3480952380952385
+        },
+        {
+            "name": "Leon Bailey",
+            "rating": 6.332857142857142
+        },
+        {
+            "name": "Jadon Sancho",
+            "rating": 6.3327777777777765
+        },
+        {
+            "name": "Marco Bizot",
+            "rating": 6.316000000000001
+        },
+        {
+            "name": "Victor LindelÃ¶f",
+            "rating": 6.285
+        },
+        {
+            "name": "Harvey Elliott",
+            "rating": 6.1899999999999995
+        },
+        {
+            "name": "Lamare Bogarde",
+            "rating": 6.153478260869564
+        },
+        {
+            "name": "Jamaldeen Jimoh-Aloba",
+            "rating": 6.12
+        },
+        {
+            "name": "Alysson Edward",
+            "rating": 6.083333333333333
+        },
+        {
+            "name": "George Hemmings",
+            "rating": 6.07
+        },
+        {
+            "name": "AndrÃ©s GarcÃ­a",
+            "rating": 5.989999999999999
+        },
+        {
+            "name": "Bradley Burrowes",
+            "rating": 5.83
+        }
+    ],
+    "h2h_history_count": 0,
+    "recent_meetings": [],
+    "team_styles": {
+        "Manchester United": [
+            "Muchos disparos",
+            "Intentos de pase al hueco a menudo",
+            "Posesión de balón",
+            "Pases cortos",
+            "Control del juego en campo contrario",
+            "Ataques por el centro",
+            "Once titular consistente",
+            "No-agresivo",
+            "Juego agresivo por parte de los rivales"
+        ],
+        "Aston Villa": [
+            "Posesión de balón",
+            "Pases cortos",
+            "Ataques por el centro",
+            "Disparos desde lejos",
+            "Jugar la trampa del fuera de juego",
+            "Juego agresivo por parte de los rivales",
+            "No-agresivo",
+            "Rotación de su once titular"
+        ]
+    },
+    "match_forecast": [
+        {
+            "prediction": "Manchester United marcará de disparo lejanos",
+            "probability": "Muy probable"
+        },
+        {
+            "prediction": "Manchester United creará muchas ocasiones de gol",
+            "probability": "Muy probable"
+        },
+        {
+            "prediction": "Manchester United marcará tras pase al hueco",
+            "probability": "Probable"
+        },
+        {
+            "prediction": "Aston Villa le dará la vuelta al marcador",
+            "probability": "Probable"
+        },
+        {
+            "prediction": "Habrá pocas amonestaciones",
+            "probability": "Probable"
+        }
+    ]
+}
